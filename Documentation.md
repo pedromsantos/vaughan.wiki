@@ -1130,7 +1130,7 @@ Statments
 sonicPiStop
 ```
 
-Execute sample code above: ```cd Vaughan``` and ```sharpi SonicPiLiveLoop.fsx``` to stop this script sound, for now, you have to do it from SonicPi interface (could not get message to halt execution to work yet).
+Execute sample code above: ```cd Vaughan``` and ```fsharpi SonicPiLiveLoop.fsx``` to stop this script sound, for now, you have to do it from SonicPi interface (could not get message to halt execution to work yet).
 
 ### Song DSL example
 
