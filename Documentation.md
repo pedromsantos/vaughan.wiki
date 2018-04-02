@@ -1,4 +1,4 @@
-### Table of Contents
+# Table of Contents
 
 * Basics
   * [Notes](#notes)
@@ -19,7 +19,7 @@
 * Examples
   * [Example fsx](#example-usage)
 
-### Notes
+## Notes
 
 ```fsharp
 open Vaughan.Notes
@@ -36,7 +36,7 @@ open Vaughan.Notes
 | intervalBetween C FSharp     | DiminishedFifth |
 | transpose C MajorSixth       | A               |
 
-### Intervals
+## Intervals
 
 ```fsharp
 open Vaughan.Notes
@@ -47,7 +47,7 @@ open Vaughan.Notes
 | intervalName DiminishedFifth | "DiminishedFifth" |
 | fromDistance 6               | DiminishedFifth   |
 
-### Keys
+## Keys
 
 ```fsharp
 open Vaughan.Notes
@@ -60,7 +60,7 @@ open Vaughan.Keys
 | keyNotes EFlatMajor  | [ EFlat; F; G; AFlat; BFlat; C; D ] |
 | keyNotes DMinor      | [ D; E; F; G; A; BFlat; C ]         |
 
-### Scales
+## Scales
 
 ```fsharp
 open Vaughan.Notes
@@ -72,7 +72,7 @@ open Vaughan.Scales
 | createScaleNotes Phrygian C        | [ C; DFlat; EFlat; F; G; AFlat; BFlat]     |
 | createScaleNotes LydianAugmented C | [ C; D; E; FSharp; GSharp; A; B ]          |
 
-### Chords
+## Chords
 
 ```fsharp
 open Vaughan.Notes
@@ -101,7 +101,7 @@ let cMaj = chordFromRootAndFunction c Major
 | invertionWithLeadClosestToNote cMaj CSharp                  | cMaj &#124;> invert                               |
 | invertionWithBassClosestToNote cMaj F                      | cMaj &#124;> invert                               |
 
-### Scale harmonizing
+## Scale harmonizing
 
 ```fsharp
 open Vaughan.Notes
@@ -125,7 +125,7 @@ let cMinor = createScaleNotes HarmonicMinor C
 | triadsHarmonizer ScaleDgrees.I cMinor        | cMin           |
 | seventhsHarmonizer ScaleDgrees.I cIonian     | cMaj7          |
 
-### Guitar chord tab drawing
+## Guitar chord tab drawing
 
 ```fsharp
 open Vaughan.Notes
@@ -295,7 +295,7 @@ A|----3-------5-------7-------8--------|
 E|-------------------------------------|
 ```
 
-### Guitar scales tab drawing
+## Guitar scales tab drawing
 
 ```fsharp
 open Vaughan.Notes
@@ -379,7 +379,7 @@ A||------------10--12--------------------------------------||
 E||---10--12--13-------------------------------------------||
 ```
 
-### Guitar arpeggio tab drawing
+## Guitar arpeggio tab drawing
 
 ```fsharp
 open Vaughan.Notes
@@ -487,7 +487,7 @@ A||------------10--15--19-------------------------------------||
 E||---12--15--20----------------------------------------------||
 ```
 
-### Guitar improvising over chords with arpegios
+###Guitar improvising over chords with arpeggios
 
 ```fsharp
 open Vaughan.Notes
@@ -567,7 +567,7 @@ A||---------5--8-------------------||
 E||---5--6-------------------------||
 ```
 
-### Guitar improvising over chords with scales containing all chord tones
+## Guitar improvising over chords with scales containing all chord tones
 
 ```fsharp
 open Vaughan.Notes
@@ -1048,7 +1048,7 @@ A||------------5--6--8----------------------------------||
 E||---5--6--8-------------------------------------------||
 ```
 
-#### SonicPI integration
+### SonicPI integration
 
 Experimental, still very new, may change a lot
 
@@ -1091,7 +1091,7 @@ Statments[
 
 Execute sample code above: ```cd Vaughan``` and ```fsharpi SonicPi.fsx```
 
-#### Live loop example
+### Live loop example
 
 ```fsharp
 #r "../packages/bespoke-osc-library/1.0.0/lib/Bespoke.Common.Osc.dll"
@@ -1124,7 +1124,7 @@ sonicPiStop
 
 Execute sample code above: ```cd Vaughan``` and ```sharpi SonicPiLiveLoop.fsx``` to stop this script sound, for now, you have to do it from SonicPi interface (could not get message to halt execution to work yet).
 
-#### Song DSL example
+### Song DSL example
 
 DSL for communicating with SonicPi, requires SonicPi on machine and requires SonicPi to be running.
 
@@ -1171,7 +1171,7 @@ Statments[UseBpm 120<bpm>; WithSynth(Pluck, [section])]
 
 Execute sample code above: ```cd Vaughan``` and ```fsharpi SonicPiSong.fsx```
 
-### Example usage
+## Example usage
 
 ```fsharp
 #load "Infrastructure.fs"
