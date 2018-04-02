@@ -12,8 +12,8 @@
   * [Scale tab drawing](#guitar-scales-tab-drawing)
   * [Arpeggio tab drawing](#guitar-arpeggio-tab-drawing)
 * Guitar improvisation
-  * [Improvising over chords with arpegios](#guitar-improvising-over-chords-with-arpegios)
-  * [Improvising over chords with scale](#guitar-improvising-over-chords-with-scales-containing-all-chord-tones)
+  * [Improvising over chords with arpegios](#guitar-improvising-over-chords-with-arpeggios)
+  * [Improvising over chords with scale](#guitar-improvising-over-chords-with-scales)
 * SonicPI
   * [SonicPI integration](#sonicpi-integration)
 * Examples
