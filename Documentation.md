@@ -19,6 +19,7 @@
 * Examples
   * [Example fsx](#example-usage)
 
+# Basics
 ## Notes
 
 ```fsharp
@@ -124,6 +125,8 @@ let cMinor = createScaleNotes HarmonicMinor C
 | triadsHarmonizer ScaleDgrees.I cMinor        | cMin           |
 | triadsHarmonizer ScaleDgrees.I cMinor        | cMin           |
 | seventhsHarmonizer ScaleDgrees.I cIonian     | cMaj7          |
+
+# Guitar basics
 
 ## Guitar chord tab drawing
 
@@ -486,8 +489,9 @@ D||---------------------10--14--17----------------------------||
 A||------------10--15--19-------------------------------------||
 E||---12--15--20----------------------------------------------||
 ```
+# Guitar improvisation
 
-###Guitar improvising over chords with arpeggios
+## Guitar improvising over chords with arpeggios
 
 ```fsharp
 open Vaughan.Notes
@@ -1048,7 +1052,9 @@ A||------------5--6--8----------------------------------||
 E||---5--6--8-------------------------------------------||
 ```
 
-### SonicPI integration
+# SonicPI
+
+## SonicPI integration
 
 Experimental, still very new, may change a lot
 
@@ -1171,7 +1177,11 @@ Statments[UseBpm 120<bpm>; WithSynth(Pluck, [section])]
 
 Execute sample code above: ```cd Vaughan``` and ```fsharpi SonicPiSong.fsx```
 
+# Examples
+
 ## Example usage
+
+This code works on last build more up to date than documentation
 
 ```fsharp
 #load "Infrastructure.fs"
