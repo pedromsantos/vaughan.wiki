@@ -28,4 +28,4 @@ Navigate to [repl.it](https://repl.it/FJHh/79) (a bit outdated and no SonicPi in
 
 ## Documentation
 
-
+[Documentation](https://github.com/pedromsantos/vaughan/wiki/Documentation)
