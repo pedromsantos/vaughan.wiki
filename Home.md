@@ -18,7 +18,7 @@ The library is now a [.NET Standard 2.0](https://blogs.msdn.microsoft.com/dotnet
 
 Navigate to [repl.it](https://repl.it/FJHh/79) (a bit outdated and no SonicPi integration) there is some sample code included with the source. The SpeechToMusic module is not available as I have not found a way to add FParsec dependency in repl.it
 
-### On your own environment
+### In your own environment
 
 1. Clone the repository to your machine
 2. Open a terminal and navigate to the repository folder
