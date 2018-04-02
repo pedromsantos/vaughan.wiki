@@ -571,7 +571,9 @@ A||---------5--8-------------------||
 E||---5--6-------------------------||
 ```
 
-## Guitar improvising over chords with scales containing all chord tones
+## Guitar improvising over chords with scales 
+
+Generated scales contain all chord tones
 
 ```fsharp
 open Vaughan.Notes
