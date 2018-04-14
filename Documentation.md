@@ -130,6 +130,8 @@ let cMinor = createScaleNotes HarmonicMinor C
 
 ## Guitar chord tab drawing
 
+Note: This part of the documentation is a bit out of date on 14/04/2018 see sample code until I have time to update documentation
+
 ```fsharp
 open Vaughan.Notes
 open Vaughan.Chords
@@ -384,6 +386,8 @@ E||---10--12--13-------------------------------------------||
 
 ## Guitar arpeggio tab drawing
 
+Note: This part of the documentation is a bit out of date on 14/04/2018 see sample code until I have time to update documentation
+
 ```fsharp
 open Vaughan.Notes
 open Vaughan.Chords
@@ -492,6 +496,8 @@ E||---12--15--20----------------------------------------------||
 # Guitar improvisation
 
 ## Guitar improvising over chords with arpeggios
+
+Note: This part of the documentation is a bit out of date on 14/04/2018 see sample code until I have time to update documentation
 
 ```fsharp
 open Vaughan.Notes
