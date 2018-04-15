@@ -41,16 +41,16 @@ let scaleNoteNames scale =
 
 (createScalesForChords 5 8 chords)
 |> List.mapi (fun i scalesPerChord ->  
-                        printf "# Scales than include all chord tones of %s\n" (name chords.[i])
-                        scalesPerChord 
-                        |> List.map (fun scale -> 
-                                        printf "## %s\n" (scaleName scale)
-                                        printf "* Chord notes %s\n" (chordToneNames chords.[i])
-                                        printf "* Scale notes %s\n" (scaleNoteNames scale)
-                                        [StandardTunning; Start; Scale(scale); End]
-                                        |> renderTab
-                                        |> printf "```\n%s```\n")
-                        )
+                printf "# Scales than include all chord tones of %s\n" (name chords.[i])
+                scalesPerChord 
+                |> List.map (fun scale -> 
+                                printf "## %s\n" (scaleName scale)
+                                printf "* Chord notes %s\n" (chordToneNames chords.[i])
+                                printf "* Scale notes %s\n" (scaleNoteNames scale)
+                                [StandardTunning; Start; Scale(scale); End]
+                                |> renderTab
+                                |> printf "```\n%s```\n")
+                )
 ```
 
 # Scales than include all chord tones of CMin7
