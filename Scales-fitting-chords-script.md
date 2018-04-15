@@ -22,8 +22,13 @@ open Vaughan.ImprovisationGuitar
 open Vaughan.ChordVoiceLeading
 
 let chords = [
-              chord C Minor7; chord F Dominant7; chord BFlat Major7;
-              chord EFlat Major7; chord A Minor7b5; chord D Dominant7; chord G Minor7
+              chord C Minor7; 
+              chord F Dominant7; 
+              chord BFlat Major7;
+              chord EFlat Major7; 
+              chord A Minor7b5; 
+              chord D Dominant7; 
+              chord G Minor7
              ]
 
 let scaleName scale = 
