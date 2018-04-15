@@ -54,9 +54,9 @@ let progression = [
 
 Output:
 
-Common scales for all chords:
-A Locrian
-C Dorian
-D Phrygian
-Eb Lydian
-G Aolian
+Common scales for all chords:<br/>
+A Locrian<br/>
+C Dorian<br/>
+D Phrygian<br/>
+Eb Lydian<br/>
+G Aolian<br/>
