@@ -26,9 +26,18 @@ let chords = [
               chord EFlat Major7; chord A Minor7b5; chord D Dominant7; chord G Minor7
              ]
 
-let scaleName scale = sprintf "%s %A" (noteName (scale.Scale.Notes.[0])) scale.Scale.Scale 
-let chordToneNames (chord:Chord) = sprintf "%s" (chord.Notes |> List.map (fst >> noteName) |> List.fold (fun r s -> r + s + " ") "")
-let scaleNoteNames scale = sprintf "%s" (scale.Scale.Notes |> List.map noteName |> List.fold (fun r s -> r + s + " ") "") 
+let scaleName scale = 
+    sprintf "%s %A" (noteName (scale.Scale.Notes.[0])) scale.Scale.Scale 
+
+let chordToneNames (chord:Chord) = 
+    sprintf "%s" (chord.Notes 
+                    |> List.map (fst >> noteName) 
+                    |> List.fold (fun r s -> r + s + " ") "")
+
+let scaleNoteNames scale = 
+    sprintf "%s" (scale.Scale.Notes 
+                    |> List.map noteName 
+                    |> List.fold (fun r s -> r + s + " ") "") 
 
 (createScalesForChords 5 8 chords)
 |> List.mapi (fun i scalesPerChord ->  
