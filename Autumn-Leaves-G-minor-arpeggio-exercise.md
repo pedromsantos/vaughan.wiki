@@ -1,3 +1,62 @@
+```fsharp
+#load "Infrastructure.fs"
+#load "Domain.fs"
+#load "Notes.fs"
+#load "Chords.fs"
+#load "Keys.fs"
+#load "Scales.fs"
+#load "ScaleHarmonizer.fs"
+#load "Guitar.fs"
+#load "ImprovisationGuitar.fs"
+#load "ChordVoiceLeading.fs"
+
+open Vaughan.Domain
+open Vaughan.Notes
+open Vaughan.Chords
+open Vaughan.Keys
+open Vaughan.Scales
+open Vaughan.ScaleHarmonizer
+open Vaughan.Guitar
+open Vaughan.GuitarTab
+open Vaughan.ImprovisationGuitar
+open Vaughan.ChordVoiceLeading
+
+let generateArpeggioExercise arpeggio =
+    [
+        ascEightsRootAbove, "Root above"; ascEightsRootBelow, "Root below"; 
+        ascEightsThirdAbove, "Third above"; ascEightsThirdBelow, "Third below"; 
+        ascEightsSeventhAbove, "Seventh above"; ascEightsSeventhBelow, "Seventh below";
+        descEightsRootAbove, "Root above"; descEightsRootBelow, "Root below"; 
+        descEightsThirdAbove, "Third above"; descEightsThirdBelow, "Third below"; 
+        descEightsSeventhAbove, "Seventh above"; descEightsSeventhBelow, "Seventh below"
+        ascEightsRootEnclosed, "Root enclosed"; descEightsRootEnclosed, "Root enclosed"; 
+        ascEightsThirdEnclosed, "Third enclosed"; descEightsThirdEnclosed, "Third enclosed"; 
+        ascEightsSeventhEnclosed, "Seventh enclosed"; descEightsSeventhEnclosed, "Seventh enclosed"; 
+    ]
+    |> List.map (fun form ->  
+                    [StandardTunning; Start; Notes((fst form) arpeggio); End]
+                    |> renderTab
+                    |> printf "### %s\n```\n%s```\n" (snd form))
+
+[
+    guitarArpeggio 5 8 (chord C Minor7);
+    guitarArpeggio 5 8 (chord F Dominant7);
+    guitarArpeggio 5 8 (chord BFlat Major7);
+    guitarArpeggio 5 8 (chord EFlat Major7);
+    guitarArpeggio 5 8 (chord A Minor7b5);
+    guitarArpeggio 5 9 (chord D Dominant7);
+    guitarArpeggio 5 8 (chord G Minor7) 
+]
+|> List.map (fun a -> 
+                        printf "# ====== %s ======\n" (name a.BaseChord)
+                        printf "## === Arpeggio ==="
+                        [StandardTunning; Start; Arpeggio(a); End]
+                        |> renderTab
+                        |> printf "\n```\n%s```\n"
+                        printf "## === Exercises ===\n"
+                        generateArpeggioExercise a)
+```
+
 # ====== Cm7 ======
 ## === Arpeggio ===
 ```
