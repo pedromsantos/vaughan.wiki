@@ -26,17 +26,22 @@ let chords = [
               chord EFlat Major7; chord A Minor7b5; chord D Dominant7; chord G Minor7
              ]
 
+let scaleName scale = sprintf "%s %A" (noteName (scale.Scale.Notes.[0])) scale.Scale.Scale 
+let chordToneNames (chord:Chord) = sprintf "%s" (chord.Notes |> List.map (fst >> noteName) |> List.fold (fun r s -> r + s + " ") "")
+let scaleNoteNames scale = sprintf "%s" (scale.Scale.Notes |> List.map noteName |> List.fold (fun r s -> r + s + " ") "") 
+
 (createScalesForChords 5 8 chords)
 |> List.mapi (fun i scalesPerChord ->  
                         printf "# Scales than include all chord tones of %s\n" (name chords.[i])
                         scalesPerChord 
                         |> List.map (fun scale -> 
-                                        printf "## %s %A\n" (noteName (scale.Scale.Notes.[0])) scale.Scale.Scale
-                                        printf "* Chord notes %s\n" (chords.[i].Notes |> List.map (fst >> noteName) |> List.fold (fun r s -> r + s + " ") "")
-                                        printf "* Scale notes %s\n" (scale.Scale.Notes |> List.map noteName |> List.fold (fun r s -> r + s + " ") "")
+                                        printf "## %s\n" (scaleName scale)
+                                        printf "* Chord notes %s\n" (chordToneNames chords.[i])
+                                        printf "* Scale notes %s\n" (scaleNoteNames scale)
                                         [StandardTunning; Start; Scale(scale); End]
                                         |> renderTab
                                         |> printf "```\n%s```\n")
+                        )
 ```
 
 # Scales than include all chord tones of CMin7
