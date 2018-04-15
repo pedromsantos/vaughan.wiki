@@ -48,10 +48,15 @@ let progression = [
 |> List.map (fun scalesPerChord -> scalesPerChord |> List.map scaleName)
 |> Seq.map Set.ofList
 |> Seq.reduce Set.intersect
-|> Seq.fold (fun r s -> r + s + " ") ""
-|> printf "Common scales for all chords: %s\n"
+|> Seq.fold (fun r s -> r + s + "\n") ""
+|> printf "Common scales for all chords: \n%s\n"
 ```
 
 Output:
 
-Common scales for all chords: A Locrian C Dorian D Phrygian Eb Lydian G Aolian
+Common scales for all chords:
+A Locrian
+C Dorian
+D Phrygian
+Eb Lydian
+G Aolian
