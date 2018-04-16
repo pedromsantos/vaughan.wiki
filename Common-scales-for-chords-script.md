@@ -53,7 +53,17 @@ let progression = [
 
 # Common scales for all chords:
 **Bb MajorSixthDiminishedScale**<br/>
-WTF? See [Barry Harris's Sixth Diminished Scale](https://cochranemusic.com/barry-harris-6th-dim-scale-diminished) and [Youtube lesson on this. The 6th Diminished Scale - Major and Minor by Roni Ben-Hur](https://www.youtube.com/watch?v=YdMA8Ll2RI4)
+WTF? See [Barry Harris's Sixth Diminished Scale](https://cochranemusic.com/barry-harris-6th-dim-scale-diminished) and [Youtube lesson on this. The 6th Diminished Scale - Major and Minor by Roni Ben-Hur](https://www.youtube.com/watch?v=YdMA8Ll2RI4) and (Gypsy Jazz Chords | Sixth Diminished Scale Harmony)[https://www.youtube.com/watch?v=a9yDyrXw4U8]
+
+* CMin7 -> C Eb G Bb
+* F7 -> F A C Eb
+* BbMaj7 -> Bb D F A
+* EbMaj7 -> Eb G Bb D
+* Amin7b5 -> A C Eb G
+* D7 -> D F# A C
+* Gmin7 -> G Bb D F
+* Bb MajorSixthDiminishedScale -> Bb C D Eb F F# G A
+
 ```
 e||--------------------------------------------------5--6--8--||
 B||-----------------------------------------6--7--8-----------||
