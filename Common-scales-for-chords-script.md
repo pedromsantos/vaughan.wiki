@@ -56,7 +56,12 @@ Output:
 
 Common scales for all chords:<br/>
 A Locrian<br/>
+Bb Bebop<br/>
+Bb Ionian<br/>
+Bb SixthDiminishedScale<br/>
 C Dorian<br/>
 D Phrygian<br/>
 Eb Lydian<br/>
+F Bebop<br/>
+F Mixolydian<br/>
 G Aolian<br/>
