@@ -49,10 +49,10 @@ let progression = [
 |> Seq.map Set.ofList
 |> Seq.reduce Set.intersect
 |> Seq.fold (fun r s -> r + s + "\n") ""
-|> printf "Common scales for all chords: \n%s\n"
+|> printf "# Common scales for all chords: \n%s\n"
 ```
 
 Output:
 
-Common scales for all chords:<br/>
+# Common scales for all chords:<br/>
 Bb SixthDiminishedScale<br/>
