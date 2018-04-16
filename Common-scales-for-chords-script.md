@@ -40,7 +40,7 @@ let progression = [
               chord BFlat Major7;
               chord EFlat Major7;
               chord A Minor7b5;
-              chord D Minor7;
+              chord D Dominant7;
               chord G Minor7
              ]
 
@@ -55,13 +55,4 @@ let progression = [
 Output:
 
 Common scales for all chords:<br/>
-A Locrian<br/>
-Bb Bebop<br/>
-Bb Ionian<br/>
 Bb SixthDiminishedScale<br/>
-C Dorian<br/>
-D Phrygian<br/>
-Eb Lydian<br/>
-F Bebop<br/>
-F Mixolydian<br/>
-G Aolian<br/>
