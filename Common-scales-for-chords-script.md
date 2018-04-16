@@ -55,4 +55,4 @@ let progression = [
 Output:
 
 # Common scales for all chords:
-Bb SixthDiminishedScale<br/>
+Bb SixthDiminishedScale [what!!!](https://cochranemusic.com/barry-harris-6th-dim-scale-diminished)
