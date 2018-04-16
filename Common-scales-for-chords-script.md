@@ -54,4 +54,4 @@ let progression = [
 
 # Common scales for all chords:
 **Bb SixthDiminishedScale**<br/>
-Why? [Barry Harris's Sixth Diminished Scale!!!](https://cochranemusic.com/barry-harris-6th-dim-scale-diminished) and [Youtube lesson on this](https://www.youtube.com/watch?v=YdMA8Ll2RI4)
+Why? See [Barry Harris's Sixth Diminished Scale](https://cochranemusic.com/barry-harris-6th-dim-scale-diminished) and [Youtube lesson on this](https://www.youtube.com/watch?v=YdMA8Ll2RI4)
