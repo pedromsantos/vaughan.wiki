@@ -52,7 +52,7 @@ let progression = [
 ```
 
 # Common scales for all chords:
-**Bb SixthDiminishedScale**<br/>
+**Bb MajorSixthDiminishedScale**<br/>
 WTF? See [Barry Harris's Sixth Diminished Scale](https://cochranemusic.com/barry-harris-6th-dim-scale-diminished) and [Youtube lesson on this. The 6th Diminished Scale - Major and Minor by Roni Ben-Hur](https://www.youtube.com/watch?v=YdMA8Ll2RI4)
 ```
 e||--------------------------------------------------5--6--8--||
