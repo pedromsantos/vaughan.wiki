@@ -45,7 +45,7 @@ let progression = [
              ]
 
 (createScalesForChords 5 8 chords)
-|> Seq.map ((fun scalesPerChord -> scalesPerChord |> List.map scaleName) >> Set.ofList)
+|> Seq.map ((fun scalesPerChord -> scalesPerChord |> List.map (fun s -> scaleName s.Scale)) >> Set.ofList)
 |> Seq.reduce Set.intersect
 |> Seq.fold (fun r s -> r + s + "\n") ""
 |> printf "Common scales for all chords: \n%s\n"
