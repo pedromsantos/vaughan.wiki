@@ -54,5 +54,5 @@ let progression = [
 
 Output:
 
-# Common scales for all chords:<br/>
+# Common scales for all chords:
 Bb SixthDiminishedScale<br/>
