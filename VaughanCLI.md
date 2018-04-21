@@ -182,7 +182,7 @@ dotnet VaughanCli.dll tab
     * A#
     * Bb
     * B
-   -q
+  * -q
     * Major
     * Augmented
     * Major6
