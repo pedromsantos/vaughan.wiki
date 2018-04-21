@@ -117,12 +117,12 @@ dotnet VaughanCli.dll tab
     * Drop2
     * Drop3 
   * -inversion
-    * 
-* arpeggio
     * root
     * first
     * second
     * third
+* arpeggio
+   
 ## Command
 ```txt
 dotnet VaughanCli.dll tab scale -r C -t ionian -min 5 -max 8
