@@ -44,23 +44,23 @@ E||--5--6--------------------------||
 dotnet VaughanCli.dll tab
 * `scale`
   * `-root` or `-r` (root note of the scale)
-    * C
-    * C#
-    * Db 
-    * D
-    * D#
-    * Eb
-    * E
-    * F
-    * F#
-    * Gb
-    * G
-    * G#
-    * Ab
-    * A
-    * A#
-    * Bb
-    * B
+    * `C`
+    * `C#`
+    * `Db` 
+    * `D`
+    * `D#`
+    * `Eb`
+    * `E`
+    * `F`
+    * `F#`
+    * `Gb`
+    * `G`
+    * `G#`
+    * `Ab`
+    * `A`
+    * `A#`
+    * `Bb`
+    * `B`
   * `-type` or `-t` (scale type) (default value = Ionian)
     * Ionian
     * Dorian
