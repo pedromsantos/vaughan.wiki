@@ -42,7 +42,7 @@ E||--5--6--------------------------||
 
 # Documentation
 `dotnet VaughanCli.dll tab` <`scale`, `chord`, `arpeggio`> <`options`>
-* `scale`
+* `scale` Command options:
   * `-root` or `-r` (root note of the scale)
     * `C`
     * `C#`
@@ -90,7 +90,7 @@ E||--5--6--------------------------||
     * `Dominantb5DiminishedScale`
   * -minFret or -min (0, 24)
   * -maxFret or -max (0, 24)
-* `chord`
+* `chord` Command options:
   * `-root` or `-r` (root note of the scale)
     * `C`
     * `C#`
@@ -161,7 +161,7 @@ E||--5--6--------------------------||
     * first
     * second
     * third
-* `arpeggio`
+* `arpeggio` Command options:
   * `-minFret` or `-min` (0, 24) (Minimum guitar fret) (default value = 0)
   * `-maxFret` or `-max` (0, 24) (Maximum guitar fret) (default value = 3)
   * `-chord` or `-c` (Base chord for arpeggio)
