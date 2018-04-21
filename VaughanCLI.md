@@ -3,8 +3,7 @@ VaughanCLI is a command line app to draw guitar tab
 ## usage
 dotnet VaughanCli.dll tab
 * scale
-  * -root or -r 
-    * root note of the scale 
+  * -root or -r (root note of the scale)
     * C
     * C#
     * Db 
@@ -22,7 +21,7 @@ dotnet VaughanCli.dll tab
     * A#
     * Bb
     * B
-  * -type or -t
+  * -type or -t (scale type)
     * Ionian
     * Dorian
     * Phrygian
