@@ -1,3 +1,11 @@
+VaughanCLI is a command line app to draw guitar tab
+
+## usage
+dotnet VaughanCli.dll tab
+* scale
+* chord
+* arpeggio
+
 ## Command
 ```txt
 dotnet VaughanCli.dll tab scale -r C -t ionian -min 5 -max 8
