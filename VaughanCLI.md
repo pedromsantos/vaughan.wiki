@@ -41,7 +41,7 @@ E||--5--6--------------------------||
 ```
 
 # Documentation
-dotnet VaughanCli.dll tab
+`dotnet VaughanCli.dll tab` <`scale`, `chord`, `arpeggio`> <`options`>
 * `scale`
   * `-root` or `-r` (root note of the scale)
     * `C`
