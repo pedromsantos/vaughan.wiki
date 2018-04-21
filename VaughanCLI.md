@@ -61,7 +61,7 @@ dotnet VaughanCli.dll tab
     * A#
     * Bb
     * B
-  * -type or -t (scale type)
+  * -type or -t (scale type) (default value = Ionian)
     * Ionian
     * Dorian
     * Phrygian
@@ -109,12 +109,12 @@ dotnet VaughanCli.dll tab
     * A#
     * Bb
     * B
-  * -bass or -b (Guitar bass string for chord)
+  * -bass or -b (Guitar bass string for chord) (default value = sixth)
     * third
     * fourth 
     * fifth
     * sixth
-  * -quality or -q (Quality of the chord)
+  * -quality or -q (Quality of the chord) (default value = Major)
     * Major
     * Augmented
     * Major6
@@ -152,18 +152,18 @@ dotnet VaughanCli.dll tab
     * Sus4
     * Sus4Diminished
     * Sus4Augmented
-  * -form or -f (Form of the chord)
+  * -form or -f (Form of the chord) (default value = Closed)
     * Closed
     * Drop2
     * Drop3 
-  * -inversion or -i (Inversion of the chord)
+  * -inversion or -i (Inversion of the chord) (default value = root)
     * root
     * first
     * second
     * third
 * arpeggio
-  * -minFret or -min 5 (Minimum guitar fret)
-  * -maxFret or -max 8 (Maximum guitar fret)
+  * -minFret or -min 5 (Minimum guitar fret) (default value = 0)
+  * -maxFret or -max 8 (Maximum guitar fret) (default value = 3)
   * -chord or -c (Base chord for arpeggio)
   * -root or -r (Root of the the base chord)
     * C
@@ -183,7 +183,7 @@ dotnet VaughanCli.dll tab
     * A#
     * Bb
     * B
-  * -quality or -q (Quality of the base chord)
+  * -quality or -q (Quality of the base chord) (default value = Major)
     * Major
     * Augmented
     * Major6
