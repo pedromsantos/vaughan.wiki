@@ -1,4 +1,5 @@
 VaughanCLI is a command line app to draw guitar tab
+# Example usage
 ## Command
 ```txt
 dotnet VaughanCli.dll tab scale -r Bb -t ionian -min 5 -max 8
@@ -39,7 +40,7 @@ A||--------5--8--------------------||
 E||--5--6--------------------------||
 ```
 
-## usage
+# Documentation
 dotnet VaughanCli.dll tab
 * scale
   * -root or -r (root note of the scale)
