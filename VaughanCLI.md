@@ -51,8 +51,78 @@ dotnet VaughanCli.dll tab
   * -minFret or -min (0, 24)
   * -maxFret or -max (0, 24)
 * chord
+  * -root or -r (root note of the scale)
+    * C
+    * C#
+    * Db 
+    * D
+    * D#
+    * Eb
+    * E
+    * F
+    * F#
+    * Gb
+    * G
+    * G#
+    * Ab
+    * A
+    * A#
+    * Bb
+    * B
+  * -bass
+    * third
+    * fourth 
+    * fifth
+    * sixth
+  * -quality
+    * Major
+    * Augmented
+    * Major6
+    * Major6Add9
+    * Major6Flat5Add9
+    * Major7
+    * Major9
+    * Major9Sharp11
+    * Major11
+    * Major13
+    * Major13Sharp11
+    * Augmented7
+    * Dominant7
+    * Dominant7Flat5
+    * Dominant7Flat9
+    * Dominant7Sharp9
+    * Dominant7Flat5Flat9
+    * Dominant7Flat5Sharp9
+    * Dominant9
+    * Dominant11
+    * Dominant13
+    * Minor
+    * Diminished
+    * Minor7
+    * Minor6
+    * Minor6Add9
+    * Minor9
+    * Diminished7
+    * Minor7b5
+    * MinorMaj7
+    * MinorMaj9
+    * Sus2
+    * Sus2Diminished
+    * Sus2Augmented
+    * Sus4
+    * Sus4Diminished
+    * Sus4Augmented
+  * -form
+    * Closed
+    * Drop2
+    * Drop3 
+  * -inversion
+    * 
 * arpeggio
-
+    * root
+    * first
+    * second
+    * third
 ## Command
 ```txt
 dotnet VaughanCli.dll tab scale -r C -t ionian -min 5 -max 8
