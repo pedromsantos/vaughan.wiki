@@ -108,12 +108,12 @@ dotnet VaughanCli.dll tab
     * A#
     * Bb
     * B
-  * -bass
+  * -bass or -b (Guitar bass string for chord)
     * third
     * fourth 
     * fifth
     * sixth
-  * -quality
+  * -quality or -q (Quality of the chord)
     * Major
     * Augmented
     * Major6
@@ -151,20 +151,20 @@ dotnet VaughanCli.dll tab
     * Sus4
     * Sus4Diminished
     * Sus4Augmented
-  * -form
+  * -form or -f (Form of the chord)
     * Closed
     * Drop2
     * Drop3 
-  * -inversion
+  * -inversion or -i (Inversion of the chord)
     * root
     * first
     * second
     * third
 * arpeggio
-  * -min 5 
-  * -max 8 
-  * -c 
-  * -r
+  * -minFret or -min 5 (Minimum guitar fret)
+  * -maxFret or -max 8 (Maximum guitar fret)
+  * -chord or -c (Base chord for arpeggio)
+  * -root or -r (Root of the the base chord)
     * C
     * C#
     * Db 
@@ -182,7 +182,7 @@ dotnet VaughanCli.dll tab
     * A#
     * Bb
     * B
-  * -q
+  * -quality or -q (Quality of the base chord)
     * Major
     * Augmented
     * Major6
