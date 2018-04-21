@@ -3,10 +3,52 @@ VaughanCLI is a command line app to draw guitar tab
 ## usage
 dotnet VaughanCli.dll tab
 * scale
-  * -root or -r (root note of the scale C, C#, Db D, D#, Eb, E, F, F#, Gb, G, ,G#, Ab, A, A#, Bb, B)
-  * -type or -t (Ionian, Dorian, Phrygian , Lydian, Mixolydian, Aolian, Locrian, MajorPentatonic, MinorPentatonic,
-Blues, HarmonicMinor, MelodicMinor, Dorianb2, LydianAugmented, NeapolitanMinor, LydianDominant, Bebop, Mixolydianb6,  LocrianSharp2, AlteredDominant, HalfWholeDiminished, WholeTone, MajorSixthDiminishedScale, MinorSixthDiminishedScale,
-DominantDiminishedScale, Dominantb5DiminishedScale)
+  * -root or -r 
+    * root note of the scale 
+    * C
+    * C#
+    * Db 
+    * D
+    * D#
+    * Eb
+    * E
+    * F
+    * F#
+    * Gb
+    * G
+    * G#
+    * Ab
+    * A
+    * A#
+    * Bb
+    * B
+  * -type or -t
+    * Ionian
+    * Dorian
+    * Phrygian
+    * Lydian
+    * Mixolydian
+    * Aolian
+    * Locrian
+    * MajorPentatonic
+    * MinorPentatonic
+    * Blues
+    * HarmonicMinor
+    * MelodicMinor
+    * Dorianb2
+    * LydianAugmented
+    * NeapolitanMinor
+    * LydianDominant
+    * Bebop
+    * Mixolydianb6
+    * LocrianSharp2
+    * AlteredDominant
+    * HalfWholeDiminished
+    * WholeTone
+    * MajorSixthDiminishedScale
+    * MinorSixthDiminishedScale,
+    * DominantDiminishedScale
+    * Dominantb5DiminishedScale
   * -minFret or -min (0, 24)
   * -maxFret or -max (0, 24)
 * chord
