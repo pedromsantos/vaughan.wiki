@@ -42,8 +42,8 @@ E||--5--6--------------------------||
 
 # Documentation
 dotnet VaughanCli.dll tab
-* scale
-  * -root or -r (root note of the scale)
+* `scale`
+  * `-root` or `-r` (root note of the scale)
     * C
     * C#
     * Db 
@@ -61,7 +61,7 @@ dotnet VaughanCli.dll tab
     * A#
     * Bb
     * B
-  * -type or -t (scale type) (default value = Ionian)
+  * `-type` or `-t` (scale type) (default value = Ionian)
     * Ionian
     * Dorian
     * Phrygian
@@ -90,8 +90,8 @@ dotnet VaughanCli.dll tab
     * Dominantb5DiminishedScale
   * -minFret or -min (0, 24)
   * -maxFret or -max (0, 24)
-* chord
-  * -root or -r (root note of the scale)
+* `chord`
+  * `-root` or `-r` (root note of the scale)
     * C
     * C#
     * Db 
@@ -109,12 +109,12 @@ dotnet VaughanCli.dll tab
     * A#
     * Bb
     * B
-  * -bass or -b (Guitar bass string for chord) (default value = sixth)
+  * `-bas`s or `-b` (Guitar bass string for chord) (default value = sixth)
     * third
     * fourth 
     * fifth
     * sixth
-  * -quality or -q (Quality of the chord) (default value = Major)
+  * `-quality` or `-q` (Quality of the chord) (default value = Major)
     * Major
     * Augmented
     * Major6
@@ -152,20 +152,20 @@ dotnet VaughanCli.dll tab
     * Sus4
     * Sus4Diminished
     * Sus4Augmented
-  * -form or -f (Form of the chord) (default value = Closed)
+  * `-form` or `-f` (Form of the chord) (default value = Closed)
     * Closed
     * Drop2
     * Drop3 
-  * -inversion or -i (Inversion of the chord) (default value = root)
+  * `-inversion` or `-i` (Inversion of the chord) (default value = root)
     * root
     * first
     * second
     * third
-* arpeggio
-  * -minFret or -min 5 (Minimum guitar fret) (default value = 0)
-  * -maxFret or -max 8 (Maximum guitar fret) (default value = 3)
-  * -chord or -c (Base chord for arpeggio)
-  * -root or -r (Root of the the base chord)
+* `arpeggio`
+  * `-minFret` or `-min` (Minimum guitar fret) (default value = 0)
+  * `-maxFret` or `-max` (Maximum guitar fret) (default value = 3)
+  * `-chord` or `-c` (Base chord for arpeggio)
+  * `-root` or `-r` (Root of the the base chord)
     * C
     * C#
     * Db 
@@ -183,7 +183,7 @@ dotnet VaughanCli.dll tab
     * A#
     * Bb
     * B
-  * -quality or -q (Quality of the base chord) (default value = Major)
+  * `-quality` or `-q` (Quality of the base chord) (default value = Major)
     * Major
     * Augmented
     * Major6
