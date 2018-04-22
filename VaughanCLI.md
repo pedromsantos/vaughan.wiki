@@ -67,7 +67,7 @@ E||---------------||
 ```
 ## Command
 ```text
-dotnet VaughanCli.dll tab voicelead -v lead -b fourth -s drop2 -c cm7 f7 bbmaj7 ebmaj7 am7b5 d7 gm7
+dotnet VaughanCli.dll tab voicelead -v lead -b fourth --chords -s drop2 -c cm7 f7 bbmaj7 ebmaj7 am7b5 d7 gm7
 ```
 ## Output
 ```txt
