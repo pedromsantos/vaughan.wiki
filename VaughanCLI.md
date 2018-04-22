@@ -65,6 +65,19 @@ D||--5--7--9--10--||
 A||--3--5--7--8---||
 E||---------------||
 ```
+## Command
+```text
+dotnet VaughanCli.dll tab voicelead -v lead -b fourth -s drop2 -c cm7 f7 bbmaj7 ebmaj7 am7b5 d7 gm7
+```
+## Output
+```txt
+e||--11--11--10--10--8--8--6--||
+B||--11--10--10--8---8--7--6--||
+G||--12--10--10--8---9--7--7--||
+D||--10--10--8---8---7--7--5--||
+A||---------------------------||
+E||---------------------------||
+```
 
 # Documentation
 `dotnet VaughanCli.dll tab` <`scale`, `chord`, `arpeggio`> <`options`>
