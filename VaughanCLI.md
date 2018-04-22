@@ -39,6 +39,17 @@ D||--------------7--8--------------||
 A||--------5--8--------------------||
 E||--5--6--------------------------||
 ```
+```text
+dotnet VaughanCli.dll tab chords -b sixth -s drop3 -c cMaj7 dMin7 eMin7 fMaj7
+```
+```txt
+e||----------------||
+B||--8--10--12--1--||
+G||--9--10--12--2--||
+D||--9--10--12--2--||
+A||----------------||
+E||--8--10--12--1--||
+```
 
 # Documentation
 `dotnet VaughanCli.dll tab` <`scale`, `chord`, `arpeggio`> <`options`>
