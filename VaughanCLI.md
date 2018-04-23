@@ -15,7 +15,7 @@ E||--5--6--8--------------------------------------------||
 ```
 ## Command
 ```txt
-dotnet VaughanCli.dll chord -r Bb -b sixth -q Major7 -f drop3 -i root
+dotnet VaughanCli.dll chord -r Bb -b sixth -q Major7 -s drop3 -i root
 ```
 ## Output
 ```txt
