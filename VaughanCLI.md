@@ -15,7 +15,7 @@ E||--5--6--8--------------------------------------------||
 ```
 ## Command
 ```txt
-dotnet VaughanCli.dll chord bbMajor7 -b sixth -s drop3 -i root
+dotnet VaughanCli.dll chord -c bbMajor7 -b sixth -s drop3 -i root
 ```
 ## Output
 ```txt
@@ -28,7 +28,7 @@ E||--6--||
 ```
 ## Command
 ```txt
-dotnet VaughanCli.dll arpeggio -min 5 -max 8 -c -r Bb -q Major7
+dotnet VaughanCli.dll arpeggio -min 5 -max 8 -c BbMajor7
 ```
 ## Output
 ```txt
