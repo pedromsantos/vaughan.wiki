@@ -1,4 +1,10 @@
 VaughanCLI is a command line app to draw guitar tab
+
+It's distributed as a .NET Core global tool and can be installed using the following command:
+`dotnet tool install -g VaughanCLI`
+
+The tool was only tested in .Net Core 2.1 RC
+
 # Example usage
 ## Command
 ```txt
